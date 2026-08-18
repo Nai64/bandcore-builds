@@ -1,2 +1,1 @@
-# bandcore-builds
-Builds for the very very modded Bandcamp client for Android devices.
+[Download desktop version](https://github.com/Nai64/BandcoreDesktop)
